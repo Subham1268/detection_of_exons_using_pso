@@ -2,11 +2,11 @@
 
     modal run cloud/modal_run.py --run smoke --smoke   # quick check with tiny settings
     modal run --detach cloud/modal_run.py --run run2  # full re-run; results land in the Modal volume
-    modal volume get exon-cnn-pso-results run2 ./results_modal
+    modal volume get exon-cnn-pso-results run2 ./output_modal
 
 training/trainer.py enables TensorFlow op determinism, so GPU runs repeat exactly.
 
-The PSO and random searches (results/search) are reused, not re-run. Package versions
+The PSO and random searches (output/metrics/search) are reused, not re-run. Package versions
 match requirements.txt; TensorFlow uses the CUDA build of the same version.
 """
 import os
@@ -24,8 +24,8 @@ image = (
                  "biopython==1.88", "imbalanced-learn==0.14.2", "matplotlib==3.11.2",
                  "pandas==3.0.6", "pyswarms==1.3.0", "scikit-learn==1.9.1", "tabulate==0.10.0")
     .add_local_dir(ROOT, "/repo", ignore=[".venv", ".venv/**", ".git", ".git/**", "archive/**",
-                                          "**/__pycache__/**", "results/**", "cloud/**", "*.log"])
-    .add_local_dir(os.path.join(ROOT, "results", "search"), "/seed/search")
+                                          "**/__pycache__/**", "output/**", "cloud/**", "*.log"])
+    .add_local_dir(os.path.join(ROOT, "output", "metrics", "search"), "/seed/search")
 )
 vol = modal.Volume.from_name("exon-cnn-pso-results", create_if_missing=True)
 app = modal.App("exon-cnn-pso-rerun", image=image)
@@ -47,8 +47,8 @@ JOBS = [
 def run_steps(steps, run="run1", smoke=False):
     out = f"/vol/{run}"
     os.makedirs(os.path.join(out, "logs"), exist_ok=True)
-    if not os.path.exists(os.path.join(out, "search")):
-        shutil.copytree("/seed/search", os.path.join(out, "search"), dirs_exist_ok=True)
+    if not os.path.exists(os.path.join(out, "metrics", "search")):
+        shutil.copytree("/seed/search", os.path.join(out, "metrics", "search"), dirs_exist_ok=True)
     env = dict(os.environ, EXON_RESULTS=out, TF_CPP_MIN_LOG_LEVEL="2", EXON_SMOKE="1" if smoke else "0")
     import tensorflow as tf
     print("TF", tf.__version__, "GPUs:", tf.config.list_physical_devices("GPU"), flush=True)

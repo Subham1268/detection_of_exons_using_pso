@@ -14,7 +14,10 @@ from data.extractor import load_genes, make_windows  # noqa: E402
 from data.preprocessor import encode_sequences  # noqa: E402
 from data.splits import group_kfold, holdout_test_groups, similarity_groups  # noqa: E402
 
-RESULTS = os.environ.get("EXON_RESULTS", os.path.join(ROOT, "results"))
+RESULTS = os.environ.get("EXON_RESULTS", os.path.join(ROOT, "output"))
+METRICS = os.path.join(RESULTS, "metrics")   # JSON / CSV / NumPy results and tables
+MODELS = os.path.join(RESULTS, "models")     # saved Keras models
+PLOTS = os.path.join(RESULTS, "plots")       # figures
 SMOKE = os.environ.get("EXON_SMOKE") == "1"   # tiny settings, only for testing the scripts
 
 
@@ -40,7 +43,7 @@ def load_config():
 
 
 def save_json(obj, *path):
-    full = os.path.join(RESULTS, *path)
+    full = os.path.join(METRICS, *path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     with open(full, "w") as f:
         json.dump(obj, f, indent=2)
@@ -48,7 +51,7 @@ def save_json(obj, *path):
 
 
 def load_json(*path):
-    with open(os.path.join(RESULTS, *path)) as f:
+    with open(os.path.join(METRICS, *path)) as f:
         return json.load(f)
 
 

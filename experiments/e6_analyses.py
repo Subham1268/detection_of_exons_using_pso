@@ -15,14 +15,14 @@ import numpy as np
 import tensorflow as tf
 from sklearn.metrics import average_precision_score
 
-from common import RESULTS, build_dataset, load_config, save_json, setup
+from common import METRICS, MODELS, build_dataset, load_config, save_json, setup
 
 log = setup("e6_analyses")
 cfg = load_config()
 ds = build_dataset(cfg)
 X, y, genes = ds["X"], ds["y"], ds["genes"]
-test = np.load(os.path.join(RESULTS, "final", "test_indices.npy"))
-probs = np.load(os.path.join(RESULTS, "final", "test_probs_per_seed.npy"))
+test = np.load(os.path.join(METRICS, "final", "test_indices.npy"))
+probs = np.load(os.path.join(METRICS, "final", "test_probs_per_seed.npy"))
 assert np.array_equal(test, ds["test_idx"])
 p = probs.mean(0)
 pred = (p >= 0.5).astype(int)
@@ -71,7 +71,7 @@ out["per_gene_auprc"] = {"genes_evaluated": len(per_gene), "median": float(np.me
                          "min": float(vals.min()), "max": float(vals.max()), "genes": per_gene}
 
 # First-layer filter motifs.
-model = tf.keras.models.load_model(os.path.join(RESULTS, "final", "final_model_seed1.keras"), compile=False)
+model = tf.keras.models.load_model(os.path.join(MODELS, "final_model_seed1.keras"), compile=False)
 conv = next(l for l in model.layers if isinstance(l, tf.keras.layers.Conv1D))
 act_model = tf.keras.Model(model.inputs, conv.output)
 Xt = X[test]

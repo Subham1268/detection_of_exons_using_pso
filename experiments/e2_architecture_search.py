@@ -13,7 +13,7 @@ import sys
 import numpy as np
 import pandas as pd
 
-from common import build_dataset, dev_folds, load_config, save_json, setup, RESULTS, describe
+from common import build_dataset, dev_folds, load_config, save_json, setup, METRICS, describe
 from model.cnn import ExonCNN
 from model.optimizer import pso_search, random_search
 from training.trainer import fit_model, predict
@@ -50,8 +50,8 @@ if method == "pso":
 else:
     best, best_score, slog, curve = random_search(score, budget, seed)
 
-os.makedirs(f"{RESULTS}/search", exist_ok=True)
-pd.DataFrame(slog.records).to_csv(f"{RESULTS}/search/{method}_all_candidates.csv", index=False)
+os.makedirs(f"{METRICS}/search", exist_ok=True)
+pd.DataFrame(slog.records).to_csv(f"{METRICS}/search/{method}_all_candidates.csv", index=False)
 save_json({"method": method, "budget_evaluations": budget, "best_params": best,
            "best_inner_val_auprc": best_score, "best_so_far_curve": curve,
            "inner_train_windows": int(len(inner_train)), "inner_val_windows": int(len(inner_val)),

@@ -5,8 +5,8 @@ set -e
 cd "$(dirname "$0")"
 PY=${PY:-.venv/bin/python}
 export TF_CPP_MIN_LOG_LEVEL=2
-mkdir -p results/logs
-run() { echo "== $*"; $PY "$@" > "results/logs/$(basename "$1" .py)_${2:-run}.out" 2>&1; }
+mkdir -p output/logs
+run() { echo "== $*"; $PY "$@" > "output/logs/$(basename "$1" .py)_${2:-run}.out" 2>&1; }
 
 if [ "$1" != "--after-search" ]; then
   run experiments/e2_architecture_search.py pso

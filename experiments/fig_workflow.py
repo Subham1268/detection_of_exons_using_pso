@@ -8,7 +8,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch  # noqa: E402
 
-from common import RESULTS  # noqa: E402
+from common import PLOTS  # noqa: E402
 
 fig, ax = plt.subplots(figsize=(10, 5.6))
 ax.set_xlim(0, 100)
@@ -64,6 +64,6 @@ ax.annotate("", xy=(84, 26), xytext=(81.5, 26), arrowprops=dict(arrowstyle="-|>"
 ax.text(50, 13.4, "test genes are not used by the search, CV, SMOTE or early stopping",
         ha="center", fontsize=7.8, color="#b91c1c", style="italic")
 
-os.makedirs(os.path.join(RESULTS, "figures"), exist_ok=True)
-fig.savefig(os.path.join(RESULTS, "figures", "fig1_workflow.png"), dpi=200, bbox_inches="tight")
+os.makedirs(PLOTS, exist_ok=True)
+fig.savefig(os.path.join(PLOTS, "fig1_workflow.png"), dpi=200, bbox_inches="tight")
 print("saved")

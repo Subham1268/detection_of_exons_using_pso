@@ -64,7 +64,7 @@ In the revision:
   configuration trained with the same seed gives identical results on GPU in every
   script (e.g. the Exon-CNN-PSO rows of Tables 5–9).
 * All experiments after the architecture search were re-run on NVIDIA T4 GPUs with
-  `cloud/modal_run.py` (the search results in `results/search/` were reused). All
+  `cloud/modal_run.py` (the search results in `output/metrics/search/` were reused). All
   numbers in the revised manuscript come from this run.
 
 ## 5. Things the authors must confirm (cannot be settled from the repository)

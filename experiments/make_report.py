@@ -1,7 +1,7 @@
 # experiments/make_report.py
 """Turns the JSON outputs of e1-e6 into the revision's tables (Markdown + CSV) and figures.
 
-Every number in results/tables and results/figures comes from a file in results/.
+Every number in output/metrics/tables and output/plots comes from a file in output/.
 Missing inputs are skipped, so the report can be built while experiments are still running.
 """
 import json
@@ -14,9 +14,9 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
-from common import RESULTS, build_dataset, load_config  # noqa: E402
+from common import METRICS, PLOTS, build_dataset, load_config  # noqa: E402
 
-TAB, FIG = os.path.join(RESULTS, "tables"), os.path.join(RESULTS, "figures")
+TAB, FIG = os.path.join(METRICS, "tables"), PLOTS
 os.makedirs(TAB, exist_ok=True)
 os.makedirs(FIG, exist_ok=True)
 COLS = ["auc", "auprc", "accuracy", "precision", "recall", "specificity", "f1", "mcc"]
@@ -26,7 +26,7 @@ plt.rcParams.update({"figure.dpi": 150, "savefig.bbox": "tight", "font.size": 9}
 
 
 def load(*p):
-    path = os.path.join(RESULTS, *p)
+    path = os.path.join(METRICS, *p)
     return json.load(open(path)) if os.path.exists(path) else None
 
 
@@ -235,7 +235,7 @@ if fe:
     fig.savefig(os.path.join(FIG, "fig_learning_curves.png"))
     plt.close(fig)
 
-    probs_path = os.path.join(RESULTS, "final", "test_probs_per_seed.npy")
+    probs_path = os.path.join(METRICS, "final", "test_probs_per_seed.npy")
     if os.path.exists(probs_path):
         from sklearn.metrics import confusion_matrix, precision_recall_curve, roc_curve
         ds = build_dataset(cfg)

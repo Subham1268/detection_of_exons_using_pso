@@ -19,7 +19,7 @@ import sys
 
 import numpy as np
 
-from common import (RESULTS, build_dataset, cross_validate, describe, dev_folds, load_config,
+from common import (METRICS, MODELS, build_dataset, cross_validate, describe, dev_folds, load_config,
                     load_json, save_json, setup, summarise)
 from data.splits import group_kfold
 from model.cnn import DEFAULT_PARAMS, ExonCNN
@@ -42,9 +42,10 @@ out = {"architecture_source": which, "params": params, "dataset": describe(ds)}
 folds = dev_folds(ds, tcfg["cv_folds"], seed)
 cv = cross_validate(ds, folds, cnn.build_model, params, "smote", tcfg, seed, log)
 out["cv_revised_regime"] = {k: cv[k] for k in ("val_summary", "train_summary", "folds")}
-os.makedirs(os.path.join(RESULTS, "final"), exist_ok=True)
+os.makedirs(os.path.join(METRICS, "final"), exist_ok=True)
+os.makedirs(MODELS, exist_ok=True)
 if which == "pso":
-    np.save(os.path.join(RESULTS, "final", "cv_oof.npy"), np.vstack([cv["oof_indices"], cv["oof_prob"]]))
+    np.save(os.path.join(METRICS, "final", "cv_oof.npy"), np.vstack([cv["oof_indices"], cv["oof_prob"]]))
     cnn_orig = ExonCNN(shape, l2=0)
     cv_o = cross_validate(ds, folds, cnn_orig.build_model, params, "smote", tcfg, seed, log,
                           patience=None, max_epochs=tcfg["original_regime"]["epochs"],
@@ -72,7 +73,7 @@ for s in tcfg["final_seeds"]:
     log.info(f"seed {s}: test AUPRC={seeds_out[-1]['test_at_0.5']['auprc']:.4f} "
              f"F1@0.5={seeds_out[-1]['test_at_0.5']['f1']:.4f} F1@{thr:.2f}={seeds_out[-1]['test_at_val_threshold']['f1']:.4f}")
     if which == "pso" and s == tcfg["final_seeds"][0]:
-        model.save(os.path.join(RESULTS, "final", "final_model_seed1.keras"))
+        model.save(os.path.join(MODELS, "final_model_seed1.keras"))
 
 ensemble = np.mean(test_probs, axis=0)
 out["test"] = {
@@ -84,8 +85,8 @@ out["test"] = {
     "ensemble_at_0.5": compute_metrics(y[test], ensemble),
 }
 if which == "pso":
-    np.save(os.path.join(RESULTS, "final", "test_probs_per_seed.npy"), np.array(test_probs))
-    np.save(os.path.join(RESULTS, "final", "test_indices.npy"), test)
+    np.save(os.path.join(METRICS, "final", "test_probs_per_seed.npy"), np.array(test_probs))
+    np.save(os.path.join(METRICS, "final", "test_indices.npy"), test)
 save_json(out, "final", f"final_evaluation_{which}.json")
 s = out["test"]["summary_at_0.5"]
 log.info(f"TEST ({which}): AUC {s['auc']['mean']:.4f}±{s['auc']['sd']:.4f} AUPRC {s['auprc']['mean']:.4f} "

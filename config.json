@@ -300,7 +300,7 @@
   "api_key": null,
   "random_state": 42,
   "data": {
-    "genbank_dir": "data/genbank",
+    "genbank_dir": "genbank_files",
     "organism": "Homo sapiens",
     "coding_features": [
       "CDS"
