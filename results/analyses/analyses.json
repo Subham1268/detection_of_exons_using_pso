@@ -1,0 +1,401 @@
+{
+  "recall_by_coding_segment_length": [
+    {
+      "bin": "<50 bp (micro-exon)",
+      "positive_windows": 8,
+      "recall": 0.125
+    },
+    {
+      "bin": "50-99 bp",
+      "positive_windows": 53,
+      "recall": 0.18867924528301888
+    },
+    {
+      "bin": "100-199 bp",
+      "positive_windows": 254,
+      "recall": 0.46062992125984253
+    },
+    {
+      "bin": ">=200 bp",
+      "positive_windows": 612,
+      "recall": 0.5343137254901961
+    }
+  ],
+  "specificity_by_distance_to_coding_boundary": [
+    {
+      "bin": "0-24 bp",
+      "negative_windows": 174,
+      "specificity": 0.9195402298850575
+    },
+    {
+      "bin": "25-99 bp",
+      "negative_windows": 495,
+      "specificity": 0.9838383838383838
+    },
+    {
+      "bin": "100-499 bp",
+      "negative_windows": 1467,
+      "specificity": 0.9925017041581459
+    },
+    {
+      "bin": ">=500 bp",
+      "negative_windows": 2841,
+      "specificity": 0.9936642027455121
+    }
+  ],
+  "per_gene_auprc": {
+    "genes_evaluated": 35,
+    "median": 0.8991102958532252,
+    "q1": 0.742397742547781,
+    "q3": 0.9638039262133464,
+    "min": 0.08114581251948119,
+    "max": 1.0000000000000002,
+    "genes": [
+      {
+        "accession": "D16583",
+        "windows": 644,
+        "positives": 42,
+        "auprc": 0.5794697795076106
+      },
+      {
+        "accession": "D28126",
+        "windows": 357,
+        "positives": 31,
+        "auprc": 0.5113213725495513
+      },
+      {
+        "accession": "J05073",
+        "windows": 72,
+        "positives": 15,
+        "auprc": 0.9958333333333333
+      },
+      {
+        "accession": "K02043",
+        "windows": 51,
+        "positives": 8,
+        "auprc": 0.8622835497835497
+      },
+      {
+        "accession": "K02212",
+        "windows": 241,
+        "positives": 25,
+        "auprc": 0.911942034178821
+      },
+      {
+        "accession": "L10822",
+        "windows": 92,
+        "positives": 27,
+        "auprc": 0.9370423038570481
+      },
+      {
+        "accession": "L13470",
+        "windows": 172,
+        "positives": 25,
+        "auprc": 0.7214101446902462
+      },
+      {
+        "accession": "L34219",
+        "windows": 269,
+        "positives": 19,
+        "auprc": 0.9369188431107933
+      },
+      {
+        "accession": "M16514",
+        "windows": 25,
+        "positives": 20,
+        "auprc": 1.0
+      },
+      {
+        "accession": "M18079",
+        "windows": 101,
+        "positives": 10,
+        "auprc": 0.40386159986966436
+      },
+      {
+        "accession": "M21024",
+        "windows": 16,
+        "positives": 7,
+        "auprc": 0.8083900226757369
+      },
+      {
+        "accession": "M24461",
+        "windows": 206,
+        "positives": 25,
+        "auprc": 0.6503695238728883
+      },
+      {
+        "accession": "M26434",
+        "windows": 1131,
+        "positives": 14,
+        "auprc": 0.08114581251948119
+      },
+      {
+        "accession": "M27132",
+        "windows": 200,
+        "positives": 32,
+        "auprc": 0.8500681566433739
+      },
+      {
+        "accession": "M35160",
+        "windows": 31,
+        "positives": 28,
+        "auprc": 0.9999999999999999
+      },
+      {
+        "accession": "M73255",
+        "windows": 109,
+        "positives": 45,
+        "auprc": 0.702875331862063
+      },
+      {
+        "accession": "U10273",
+        "windows": 46,
+        "positives": 22,
+        "auprc": 0.9498008834782881
+      },
+      {
+        "accession": "U17969",
+        "windows": 94,
+        "positives": 9,
+        "auprc": 0.8641975308641976
+      },
+      {
+        "accession": "U20982",
+        "windows": 89,
+        "positives": 15,
+        "auprc": 0.9788888888888888
+      },
+      {
+        "accession": "V00532",
+        "windows": 34,
+        "positives": 12,
+        "auprc": 0.9270846664229018
+      },
+      {
+        "accession": "X03833",
+        "windows": 236,
+        "positives": 15,
+        "auprc": 0.6415606306259912
+      },
+      {
+        "accession": "X07881",
+        "windows": 87,
+        "positives": 19,
+        "auprc": 0.8671294876359488
+      },
+      {
+        "accession": "X13556",
+        "windows": 28,
+        "positives": 25,
+        "auprc": 0.9968615384615387
+      },
+      {
+        "accession": "X52150",
+        "windows": 69,
+        "positives": 32,
+        "auprc": 0.8953467495989813
+      },
+      {
+        "accession": "X52560",
+        "windows": 35,
+        "positives": 21,
+        "auprc": 1.0000000000000002
+      },
+      {
+        "accession": "X54156",
+        "windows": 403,
+        "positives": 22,
+        "auprc": 0.7289242729743498
+      },
+      {
+        "accession": "X55760",
+        "windows": 63,
+        "positives": 27,
+        "auprc": 0.9672903921092324
+      },
+      {
+        "accession": "X56997",
+        "windows": 88,
+        "positives": 8,
+        "auprc": 0.7558712121212121
+      },
+      {
+        "accession": "X57152",
+        "windows": 115,
+        "positives": 14,
+        "auprc": 0.9066370137798708
+      },
+      {
+        "accession": "X62421",
+        "windows": 27,
+        "positives": 20,
+        "auprc": 0.9951190476190477
+      },
+      {
+        "accession": "X73428",
+        "windows": 46,
+        "positives": 8,
+        "auprc": 0.9029761904761904
+      },
+      {
+        "accession": "X79198",
+        "windows": 352,
+        "positives": 116,
+        "auprc": 0.8991102958532252
+      },
+      {
+        "accession": "Y00371",
+        "windows": 105,
+        "positives": 39,
+        "auprc": 0.9771656579767208
+      },
+      {
+        "accession": "Y00477",
+        "windows": 102,
+        "positives": 17,
+        "auprc": 0.8635679271708684
+      },
+      {
+        "accession": "Z48950",
+        "windows": 62,
+        "positives": 9,
+        "auprc": 0.9603174603174605
+      }
+    ]
+  },
+  "first_layer_filters": {
+    "kernel_size": 3,
+    "n_filters": 96,
+    "boundary_fraction_of_positions": 0.00888380758807588,
+    "top_by_information": [
+      {
+        "filter": 78,
+        "hits": 27154,
+        "information_content_bits": 6.0,
+        "consensus": "CAG",
+        "boundary_enrichment": 2.69,
+        "contains_GT_or_AG": true
+      },
+      {
+        "filter": 80,
+        "hits": 14109,
+        "information_content_bits": 5.47,
+        "consensus": "GTC",
+        "boundary_enrichment": 1.23,
+        "contains_GT_or_AG": true
+      },
+      {
+        "filter": 76,
+        "hits": 33895,
+        "information_content_bits": 5.03,
+        "consensus": "GGC",
+        "boundary_enrichment": 1.01,
+        "contains_GT_or_AG": false
+      },
+      {
+        "filter": 27,
+        "hits": 30569,
+        "information_content_bits": 5.01,
+        "consensus": "TAA",
+        "boundary_enrichment": 1.94,
+        "contains_GT_or_AG": false
+      },
+      {
+        "filter": 59,
+        "hits": 48997,
+        "information_content_bits": 5.0,
+        "consensus": "AGG",
+        "boundary_enrichment": 2.38,
+        "contains_GT_or_AG": true
+      },
+      {
+        "filter": 67,
+        "hits": 10969,
+        "information_content_bits": 5.0,
+        "consensus": "GCG",
+        "boundary_enrichment": 0.65,
+        "contains_GT_or_AG": false
+      },
+      {
+        "filter": 17,
+        "hits": 44477,
+        "information_content_bits": 4.62,
+        "consensus": "CTG",
+        "boundary_enrichment": 0.6,
+        "contains_GT_or_AG": false
+      },
+      {
+        "filter": 31,
+        "hits": 67022,
+        "information_content_bits": 4.52,
+        "consensus": "AAA",
+        "boundary_enrichment": 1.15,
+        "contains_GT_or_AG": false
+      },
+      {
+        "filter": 43,
+        "hits": 70239,
+        "information_content_bits": 4.46,
+        "consensus": "AnA",
+        "boundary_enrichment": 0.84,
+        "contains_GT_or_AG": false
+      },
+      {
+        "filter": 95,
+        "hits": 53419,
+        "information_content_bits": 4.43,
+        "consensus": "nAT",
+        "boundary_enrichment": 0.79,
+        "contains_GT_or_AG": false
+      },
+      {
+        "filter": 73,
+        "hits": 68445,
+        "information_content_bits": 4.42,
+        "consensus": "GnG",
+        "boundary_enrichment": 1.63,
+        "contains_GT_or_AG": false
+      },
+      {
+        "filter": 83,
+        "hits": 55876,
+        "information_content_bits": 4.21,
+        "consensus": "GAA",
+        "boundary_enrichment": 0.94,
+        "contains_GT_or_AG": false
+      },
+      {
+        "filter": 94,
+        "hits": 67330,
+        "information_content_bits": 4.18,
+        "consensus": "ATT",
+        "boundary_enrichment": 0.47,
+        "contains_GT_or_AG": false
+      },
+      {
+        "filter": 4,
+        "hits": 66185,
+        "information_content_bits": 4.17,
+        "consensus": "TnA",
+        "boundary_enrichment": 1.48,
+        "contains_GT_or_AG": false
+      },
+      {
+        "filter": 68,
+        "hits": 103752,
+        "information_content_bits": 4.13,
+        "consensus": "TTT",
+        "boundary_enrichment": 0.31,
+        "contains_GT_or_AG": false
+      }
+    ],
+    "n_filters_enriched_2x_at_boundaries": 4
+  },
+  "inference": {
+    "device": "CPU (x86_64, 20 cores)",
+    "windows_per_second": 13063,
+    "step_bp": 50,
+    "estimated_seconds_per_100Mb": 153.1,
+    "params": 121578
+  }
+}

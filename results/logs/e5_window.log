@@ -1,0 +1,24 @@
+2026-12-05 15:50:44,444 data.extractor INFO Loaded 291 genes from /repo/data/genbank; skipped 2: [('M18006', "organism is 'Planomicrobium okeanokoites'"), ('Z46254', "organism is 'Unknown.'")]
+2026-12-05 15:50:51,292 data.splits INFO 291 genes -> 291 similarity groups (0 similar pairs)
+2026-12-05 15:51:19,307 e5_window INFO fold 1: train AUPRC=0.7088 val AUPRC=0.6371 val F1=0.2999 epochs=9
+2026-12-05 15:51:45,237 e5_window INFO fold 2: train AUPRC=0.7418 val AUPRC=0.6413 val F1=0.3779 epochs=10
+2026-12-05 15:52:11,381 e5_window INFO fold 3: train AUPRC=0.7331 val AUPRC=0.6552 val F1=0.6062 epochs=10
+2026-12-05 15:52:39,725 e5_window INFO fold 4: train AUPRC=0.7555 val AUPRC=0.6486 val F1=0.5813 epochs=11
+2026-12-05 15:53:01,271 e5_window INFO fold 5: train AUPRC=0.7063 val AUPRC=0.6212 val F1=0.5576 epochs=8
+2026-12-05 15:53:01,275 e5_window INFO W=100: CV AUPRC 0.6407
+2026-12-05 15:53:01,540 data.extractor INFO Loaded 291 genes from /repo/data/genbank; skipped 2: [('M18006', "organism is 'Planomicrobium okeanokoites'"), ('Z46254', "organism is 'Unknown.'")]
+2026-12-05 15:53:08,552 data.splits INFO 291 genes -> 291 similarity groups (0 similar pairs)
+2026-12-05 15:53:36,868 e5_window INFO fold 1: train AUPRC=0.7898 val AUPRC=0.7248 val F1=0.6583 epochs=10
+2026-12-05 15:54:04,264 e5_window INFO fold 2: train AUPRC=0.8225 val AUPRC=0.6475 val F1=0.3145 epochs=10
+2026-12-05 15:54:32,123 e5_window INFO fold 3: train AUPRC=0.8052 val AUPRC=0.7405 val F1=0.5978 epochs=10
+2026-12-05 15:54:59,539 e5_window INFO fold 4: train AUPRC=0.8426 val AUPRC=0.6338 val F1=0.5771 epochs=10
+2026-12-05 15:55:28,340 e5_window INFO fold 5: train AUPRC=0.8505 val AUPRC=0.6406 val F1=0.5658 epochs=11
+2026-12-05 15:55:28,345 e5_window INFO W=200: CV AUPRC 0.6774
+2026-12-05 15:55:28,554 data.extractor INFO Loaded 291 genes from /repo/data/genbank; skipped 2: [('M18006', "organism is 'Planomicrobium okeanokoites'"), ('Z46254', "organism is 'Unknown.'")]
+2026-12-05 15:55:35,550 data.splits INFO 291 genes -> 291 similarity groups (0 similar pairs)
+2026-12-05 15:56:01,914 e5_window INFO fold 1: train AUPRC=0.7917 val AUPRC=0.6865 val F1=0.6078 epochs=8
+2026-12-05 15:56:25,993 e5_window INFO fold 2: train AUPRC=0.8120 val AUPRC=0.6931 val F1=0.5602 epochs=8
+2026-12-05 15:56:52,710 e5_window INFO fold 3: train AUPRC=0.8192 val AUPRC=0.6911 val F1=0.5575 epochs=9
+2026-12-05 15:57:22,723 e5_window INFO fold 4: train AUPRC=0.8069 val AUPRC=0.6430 val F1=0.6149 epochs=10
+2026-12-05 15:57:50,236 e5_window INFO fold 5: train AUPRC=0.7888 val AUPRC=0.7041 val F1=0.6317 epochs=9
+2026-12-05 15:57:50,241 e5_window INFO W=300: CV AUPRC 0.6836

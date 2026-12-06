@@ -1,0 +1,19 @@
+2026-12-05 15:49:05,380 e3_final_pso INFO Architecture (pso): {'n_conv_layers': 3, 'filters': [96, 62, 49], 'kernel_sizes': [3, 11, 14], 'pool_sizes': [2, 4, 3], 'dense_units': [31], 'dropout_rate': 0.5272, 'learning_rate': 0.000526219}
+2026-12-05 15:49:05,628 data.extractor INFO Loaded 291 genes from /repo/data/genbank; skipped 2: [('M18006', "organism is 'Planomicrobium okeanokoites'"), ('Z46254', "organism is 'Unknown.'")]
+2026-12-05 15:49:12,333 data.splits INFO 291 genes -> 291 similarity groups (0 similar pairs)
+2026-12-05 15:50:27,733 e3_final_pso INFO fold 1: train AUPRC=0.9456 val AUPRC=0.8114 val F1=0.6996 epochs=19
+2026-12-05 15:51:04,899 e3_final_pso INFO fold 2: train AUPRC=0.8262 val AUPRC=0.7318 val F1=0.5997 epochs=10
+2026-12-05 15:51:54,766 e3_final_pso INFO fold 3: train AUPRC=0.8781 val AUPRC=0.8345 val F1=0.7218 epochs=14
+2026-12-05 15:52:36,537 e3_final_pso INFO fold 4: train AUPRC=0.8710 val AUPRC=0.7548 val F1=0.6173 epochs=12
+2026-12-05 15:53:31,652 e3_final_pso INFO fold 5: train AUPRC=0.9085 val AUPRC=0.7478 val F1=0.6691 epochs=15
+2026-12-05 16:02:20,618 e3_final_pso INFO fold 1: train AUPRC=1.0000 val AUPRC=0.7743 val F1=0.6932 epochs=50
+2026-12-05 16:11:10,328 e3_final_pso INFO fold 2: train AUPRC=1.0000 val AUPRC=0.7324 val F1=0.6714 epochs=50
+2026-12-05 16:19:51,211 e3_final_pso INFO fold 3: train AUPRC=1.0000 val AUPRC=0.7988 val F1=0.7268 epochs=50
+2026-12-05 16:28:36,810 e3_final_pso INFO fold 4: train AUPRC=1.0000 val AUPRC=0.7014 val F1=0.6388 epochs=50
+2026-12-05 16:37:14,512 e3_final_pso INFO fold 5: train AUPRC=1.0000 val AUPRC=0.7384 val F1=0.6922 epochs=50
+2026-12-05 16:38:07,805 e3_final_pso INFO seed 1: test AUPRC=0.7860 F1@0.5=0.5735 F1@0.10=0.6986
+2026-12-05 16:39:00,339 e3_final_pso INFO seed 2: test AUPRC=0.8014 F1@0.5=0.7133 F1@0.44=0.7222
+2026-12-05 16:40:03,225 e3_final_pso INFO seed 3: test AUPRC=0.7937 F1@0.5=0.6241 F1@0.15=0.7134
+2026-12-05 16:40:59,316 e3_final_pso INFO seed 4: test AUPRC=0.7859 F1@0.5=0.5445 F1@0.12=0.7024
+2026-12-05 16:41:43,991 e3_final_pso INFO seed 5: test AUPRC=0.8049 F1@0.5=0.6944 F1@0.38=0.7051
+2026-12-05 16:41:44,030 e3_final_pso INFO TEST (pso): AUC 0.9328±0.0037 AUPRC 0.7944 F1 0.6300±0.0735

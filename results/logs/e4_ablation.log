@@ -1,0 +1,30 @@
+2026-12-05 15:59:38,665 data.extractor INFO Loaded 291 genes from /repo/data/genbank; skipped 2: [('M18006', "organism is 'Planomicrobium okeanokoites'"), ('Z46254', "organism is 'Unknown.'")]
+2026-12-05 15:59:45,528 data.splits INFO 291 genes -> 291 similarity groups (0 similar pairs)
+2026-12-05 15:59:46,371 e4_ablation INFO === baseline_cnn ===
+2026-12-05 16:00:13,933 e4_ablation INFO fold 1: train AUPRC=0.7987 val AUPRC=0.7170 val F1=0.3649 epochs=10
+2026-12-05 16:00:32,814 e4_ablation INFO fold 2: train AUPRC=0.7929 val AUPRC=0.6539 val F1=0.6049 epochs=10
+2026-12-05 16:00:51,890 e4_ablation INFO fold 3: train AUPRC=0.7770 val AUPRC=0.7424 val F1=0.6240 epochs=10
+2026-12-05 16:01:10,687 e4_ablation INFO fold 4: train AUPRC=0.8082 val AUPRC=0.6402 val F1=0.6105 epochs=10
+2026-12-05 16:01:29,613 e4_ablation INFO fold 5: train AUPRC=0.8276 val AUPRC=0.6766 val F1=0.4796 epochs=10
+2026-12-05 16:01:48,056 e4_ablation INFO baseline_cnn: CV AUPRC 0.6860 F1 0.5368 | test F1 0.5453
+2026-12-05 16:01:48,056 e4_ablation INFO === baseline_cnn+smote ===
+2026-12-05 16:02:15,576 e4_ablation INFO fold 1: train AUPRC=0.7898 val AUPRC=0.7248 val F1=0.6583 epochs=10
+2026-12-05 16:02:42,663 e4_ablation INFO fold 2: train AUPRC=0.8225 val AUPRC=0.6475 val F1=0.3145 epochs=10
+2026-12-05 16:03:10,677 e4_ablation INFO fold 3: train AUPRC=0.8052 val AUPRC=0.7405 val F1=0.5978 epochs=10
+2026-12-05 16:03:37,148 e4_ablation INFO fold 4: train AUPRC=0.8426 val AUPRC=0.6338 val F1=0.5771 epochs=10
+2026-12-05 16:04:06,629 e4_ablation INFO fold 5: train AUPRC=0.8505 val AUPRC=0.6406 val F1=0.5658 epochs=11
+2026-12-05 16:04:40,119 e4_ablation INFO baseline_cnn+smote: CV AUPRC 0.6774 F1 0.5427 | test F1 0.6136
+2026-12-05 16:04:40,119 e4_ablation INFO === pso_cnn ===
+2026-12-05 16:05:36,207 e4_ablation INFO fold 1: train AUPRC=0.9850 val AUPRC=0.8059 val F1=0.6821 epochs=24
+2026-12-05 16:06:13,599 e4_ablation INFO fold 2: train AUPRC=0.9085 val AUPRC=0.7104 val F1=0.5977 epochs=15
+2026-12-05 16:06:46,813 e4_ablation INFO fold 3: train AUPRC=0.8681 val AUPRC=0.8115 val F1=0.6344 epochs=13
+2026-12-05 16:07:18,196 e4_ablation INFO fold 4: train AUPRC=0.8808 val AUPRC=0.7647 val F1=0.6702 epochs=13
+2026-12-05 16:07:47,595 e4_ablation INFO fold 5: train AUPRC=0.8752 val AUPRC=0.7502 val F1=0.6822 epochs=12
+2026-12-05 16:08:23,887 e4_ablation INFO pso_cnn: CV AUPRC 0.7685 F1 0.6533 | test F1 0.5825
+2026-12-05 16:08:23,888 e4_ablation INFO === pso_cnn+smote ===
+2026-12-05 16:09:31,741 e4_ablation INFO fold 1: train AUPRC=0.9456 val AUPRC=0.8114 val F1=0.6996 epochs=19
+2026-12-05 16:10:08,793 e4_ablation INFO fold 2: train AUPRC=0.8262 val AUPRC=0.7318 val F1=0.5997 epochs=10
+2026-12-05 16:11:00,410 e4_ablation INFO fold 3: train AUPRC=0.8781 val AUPRC=0.8345 val F1=0.7218 epochs=14
+2026-12-05 16:11:43,876 e4_ablation INFO fold 4: train AUPRC=0.8710 val AUPRC=0.7548 val F1=0.6173 epochs=12
+2026-12-05 16:12:36,823 e4_ablation INFO fold 5: train AUPRC=0.9085 val AUPRC=0.7478 val F1=0.6691 epochs=15
+2026-12-05 16:13:46,050 e4_ablation INFO pso_cnn+smote: CV AUPRC 0.7761 F1 0.6615 | test F1 0.7132

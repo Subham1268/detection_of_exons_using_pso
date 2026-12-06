@@ -1,0 +1,66 @@
+{
+  "method": "pso",
+  "budget_evaluations": 64,
+  "best_params": {
+    "n_conv_layers": 3,
+    "filters": [
+      96,
+      62,
+      49
+    ],
+    "kernel_sizes": [
+      3,
+      11,
+      14
+    ],
+    "pool_sizes": [
+      2,
+      4,
+      3
+    ],
+    "dense_units": [
+      31
+    ],
+    "dropout_rate": 0.5272,
+    "learning_rate": 0.000526219
+  },
+  "best_inner_val_auprc": 0.826582203401129,
+  "best_so_far_curve": [
+    0.800392188490819,
+    0.800392188490819,
+    0.8042583748850742,
+    0.826582203401129,
+    0.826582203401129,
+    0.826582203401129,
+    0.826582203401129,
+    0.826582203401129
+  ],
+  "inner_train_windows": 28519,
+  "inner_val_windows": 7120,
+  "dataset": {
+    "genes_used": 291,
+    "genes_skipped": [
+      [
+        "M18006",
+        "organism is 'Planomicrobium okeanokoites'"
+      ],
+      [
+        "Z46254",
+        "organism is 'Unknown.'"
+      ]
+    ],
+    "similarity_groups": 291,
+    "similar_gene_pairs": 0,
+    "window_size": 200,
+    "label_mode": "center",
+    "windows_total": 41543,
+    "positive_total": 6526,
+    "positive_fraction": 0.1571,
+    "dev_genes": 252,
+    "test_genes": 39,
+    "dev_windows": 35639,
+    "dev_positive": 5599,
+    "test_windows": 5904,
+    "test_positive": 927
+  }
+}

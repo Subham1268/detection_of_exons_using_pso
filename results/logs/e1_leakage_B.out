@@ -1,0 +1,23 @@
+2026-12-05 15:59:16.195654: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-05 15:59:16.240409: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-05 15:59:16.240964: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-05 15:59:20,366 data.extractor INFO Loaded 291 genes from /repo/data/genbank; skipped 2: [('M18006', "organism is 'Planomicrobium okeanokoites'"), ('Z46254', "organism is 'Unknown.'")]
+2026-12-05 15:59:27,235 data.splits INFO 291 genes -> 291 similarity groups (0 similar pairs)
+2026-12-05 16:00:04,581 e1_leakage_B INFO P1 fold 1: val AUPRC=0.9895 F1=0.9415
+2026-12-05 16:00:40,722 e1_leakage_B INFO P1 fold 2: val AUPRC=0.9905 F1=0.9497
+2026-12-05 16:01:20,218 e1_leakage_B INFO P1 fold 3: val AUPRC=0.9888 F1=0.9440
+2026-12-05 16:01:57,313 e1_leakage_B INFO P1 fold 4: val AUPRC=0.9904 F1=0.9477
+2026-12-05 16:02:31,617 e1_leakage_B INFO P1 fold 5: val AUPRC=0.9902 F1=0.9385
+2026-12-05 16:03:16,685 e1_leakage_B INFO P1 test: 0.8048
+2026-12-05 16:03:49,393 e1_leakage_B INFO fold 1: train AUPRC=0.8615 val AUPRC=0.7944 val F1=0.7092 epochs=11
+2026-12-05 16:04:25,878 e1_leakage_B INFO fold 2: train AUPRC=0.8583 val AUPRC=0.7839 val F1=0.6942 epochs=12
+2026-12-05 16:05:02,058 e1_leakage_B INFO fold 3: train AUPRC=0.8810 val AUPRC=0.7843 val F1=0.6456 epochs=12
+2026-12-05 16:05:40,664 e1_leakage_B INFO fold 4: train AUPRC=0.9125 val AUPRC=0.7955 val F1=0.6964 epochs=13
+2026-12-05 16:06:19,847 e1_leakage_B INFO fold 5: train AUPRC=0.9184 val AUPRC=0.7936 val F1=0.7100 epochs=13
+2026-12-05 16:06:57,293 e1_leakage_B INFO P2 test: 0.7865
+2026-12-05 16:07:36,490 e1_leakage_B INFO fold 1: train AUPRC=0.8792 val AUPRC=0.7819 val F1=0.6927 epochs=13
+2026-12-05 16:08:04,240 e1_leakage_B INFO fold 2: train AUPRC=0.8214 val AUPRC=0.7156 val F1=0.6399 epochs=9
+2026-12-05 16:08:32,462 e1_leakage_B INFO fold 3: train AUPRC=0.8244 val AUPRC=0.8103 val F1=0.7331 epochs=9
+2026-12-05 16:09:04,571 e1_leakage_B INFO fold 4: train AUPRC=0.8658 val AUPRC=0.7462 val F1=0.5109 epochs=11
+2026-12-05 16:09:31,993 e1_leakage_B INFO fold 5: train AUPRC=0.8454 val AUPRC=0.7047 val F1=0.4356 epochs=9
+2026-12-05 16:10:03,320 e1_leakage_B INFO P3 test: 0.7732

@@ -1,0 +1,14 @@
+2026-12-05 15:49:04,081 e3_final_random INFO Architecture (random): {'n_conv_layers': 3, 'filters': [96, 66, 46], 'kernel_sizes': [4, 14, 8], 'pool_sizes': [2, 3, 3], 'dense_units': [58], 'dropout_rate': 0.5283, 'learning_rate': 0.00328881}
+2026-12-05 15:49:04,358 data.extractor INFO Loaded 291 genes from /repo/data/genbank; skipped 2: [('M18006', "organism is 'Planomicrobium okeanokoites'"), ('Z46254', "organism is 'Unknown.'")]
+2026-12-05 15:49:11,249 data.splits INFO 291 genes -> 291 similarity groups (0 similar pairs)
+2026-12-05 15:50:05,590 e3_final_random INFO fold 1: train AUPRC=0.9312 val AUPRC=0.8126 val F1=0.7261 epochs=12
+2026-12-05 15:50:44,063 e3_final_random INFO fold 2: train AUPRC=0.8771 val AUPRC=0.7783 val F1=0.6648 epochs=10
+2026-12-05 15:51:26,119 e3_final_random INFO fold 3: train AUPRC=0.8609 val AUPRC=0.8418 val F1=0.7145 epochs=10
+2026-12-05 15:52:06,311 e3_final_random INFO fold 4: train AUPRC=0.8833 val AUPRC=0.7733 val F1=0.6269 epochs=10
+2026-12-05 15:52:53,702 e3_final_random INFO fold 5: train AUPRC=0.9546 val AUPRC=0.7371 val F1=0.5750 epochs=12
+2026-12-05 15:53:54,410 e3_final_random INFO seed 1: test AUPRC=0.7980 F1@0.5=0.6667 F1@0.11=0.7164
+2026-12-05 15:54:57,084 e3_final_random INFO seed 2: test AUPRC=0.8132 F1@0.5=0.7287 F1@0.74=0.7096
+2026-12-05 15:55:31,510 e3_final_random INFO seed 3: test AUPRC=0.7722 F1@0.5=0.6801 F1@0.70=0.6667
+2026-12-05 15:56:11,154 e3_final_random INFO seed 4: test AUPRC=0.8006 F1@0.5=0.4584 F1@0.20=0.6968
+2026-12-05 15:56:55,677 e3_final_random INFO seed 5: test AUPRC=0.8178 F1@0.5=0.7382 F1@0.72=0.7144
+2026-12-05 15:56:55,707 e3_final_random INFO TEST (random): AUC 0.9327±0.0093 AUPRC 0.8003 F1 0.6544±0.1138

@@ -1,0 +1,5 @@
+Coding segment length,Test windows,Recall
+<50 bp (micro-exon),8,0.125
+50-99 bp,53,0.189
+100-199 bp,254,0.461
+>=200 bp,612,0.534

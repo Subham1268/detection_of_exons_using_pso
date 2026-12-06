@@ -1,0 +1,51 @@
+2026-12-05 15:49:07,580 data.extractor INFO Loaded 291 genes from /repo/data/genbank; skipped 2: [('M18006', "organism is 'Planomicrobium okeanokoites'"), ('Z46254', "organism is 'Unknown.'")]
+2026-12-05 15:49:14,615 data.splits INFO 291 genes -> 291 similarity groups (0 similar pairs)
+2026-12-05 15:49:15,459 e4_imbalance INFO === none ===
+2026-12-05 15:50:18,367 e4_imbalance INFO fold 1: train AUPRC=0.9850 val AUPRC=0.8059 val F1=0.6821 epochs=24
+2026-12-05 15:50:55,638 e4_imbalance INFO fold 2: train AUPRC=0.9085 val AUPRC=0.7104 val F1=0.5977 epochs=15
+2026-12-05 15:51:28,115 e4_imbalance INFO fold 3: train AUPRC=0.8681 val AUPRC=0.8115 val F1=0.6344 epochs=13
+2026-12-05 15:52:00,204 e4_imbalance INFO fold 4: train AUPRC=0.8808 val AUPRC=0.7647 val F1=0.6702 epochs=13
+2026-12-05 15:52:30,286 e4_imbalance INFO fold 5: train AUPRC=0.8752 val AUPRC=0.7502 val F1=0.6822 epochs=12
+2026-12-05 15:53:07,532 e4_imbalance INFO none: CV AUPRC 0.7685 F1 0.6533 | test F1 0.5825
+2026-12-05 15:53:07,532 e4_imbalance INFO === class_weight ===
+2026-12-05 15:53:48,452 e4_imbalance INFO fold 1: train AUPRC=0.9165 val AUPRC=0.8080 val F1=0.5518 epochs=17
+2026-12-05 15:54:18,266 e4_imbalance INFO fold 2: train AUPRC=0.8425 val AUPRC=0.7427 val F1=0.6464 epochs=12
+2026-12-05 15:55:07,319 e4_imbalance INFO fold 3: train AUPRC=0.9394 val AUPRC=0.8358 val F1=0.7474 epochs=22
+2026-12-05 15:55:36,872 e4_imbalance INFO fold 4: train AUPRC=0.8479 val AUPRC=0.7815 val F1=0.5460 epochs=12
+2026-12-05 15:56:22,159 e4_imbalance INFO fold 5: train AUPRC=0.9375 val AUPRC=0.7610 val F1=0.6193 epochs=19
+2026-12-05 15:56:58,247 e4_imbalance INFO class_weight: CV AUPRC 0.7858 F1 0.6222 | test F1 0.7193
+2026-12-05 15:56:58,248 e4_imbalance INFO === focal_loss ===
+2026-12-05 15:57:46,483 e4_imbalance INFO fold 1: train AUPRC=0.9309 val AUPRC=0.8088 val F1=0.6749 epochs=20
+2026-12-05 15:58:31,683 e4_imbalance INFO fold 2: train AUPRC=0.9025 val AUPRC=0.7420 val F1=0.6059 epochs=19
+2026-12-05 15:59:09,270 e4_imbalance INFO fold 3: train AUPRC=0.8575 val AUPRC=0.8365 val F1=0.6807 epochs=15
+2026-12-05 15:59:45,689 e4_imbalance INFO fold 4: train AUPRC=0.8768 val AUPRC=0.7793 val F1=0.6181 epochs=15
+2026-12-05 16:00:28,598 e4_imbalance INFO fold 5: train AUPRC=0.9333 val AUPRC=0.7578 val F1=0.5795 epochs=18
+2026-12-05 16:01:07,022 e4_imbalance INFO focal_loss: CV AUPRC 0.7849 F1 0.6318 | test F1 0.4600
+2026-12-05 16:01:07,023 e4_imbalance INFO === random_oversampling ===
+2026-12-05 16:01:49,142 e4_imbalance INFO fold 1: train AUPRC=0.9567 val AUPRC=0.8138 val F1=0.7193 epochs=11
+2026-12-05 16:02:25,395 e4_imbalance INFO fold 2: train AUPRC=0.9186 val AUPRC=0.7521 val F1=0.5646 epochs=10
+2026-12-05 16:03:00,689 e4_imbalance INFO fold 3: train AUPRC=0.8799 val AUPRC=0.8464 val F1=0.6500 epochs=9
+2026-12-05 16:03:35,031 e4_imbalance INFO fold 4: train AUPRC=0.8910 val AUPRC=0.7673 val F1=0.6849 epochs=9
+2026-12-05 16:04:06,805 e4_imbalance INFO fold 5: train AUPRC=0.8423 val AUPRC=0.7535 val F1=0.5138 epochs=8
+2026-12-05 16:04:45,878 e4_imbalance INFO random_oversampling: CV AUPRC 0.7866 F1 0.6265 | test F1 0.7117
+2026-12-05 16:04:45,879 e4_imbalance INFO === smote ===
+2026-12-05 16:05:52,023 e4_imbalance INFO fold 1: train AUPRC=0.9456 val AUPRC=0.8114 val F1=0.6996 epochs=19
+2026-12-05 16:06:30,058 e4_imbalance INFO fold 2: train AUPRC=0.8262 val AUPRC=0.7318 val F1=0.5997 epochs=10
+2026-12-05 16:07:22,429 e4_imbalance INFO fold 3: train AUPRC=0.8781 val AUPRC=0.8345 val F1=0.7218 epochs=14
+2026-12-05 16:08:06,685 e4_imbalance INFO fold 4: train AUPRC=0.8710 val AUPRC=0.7548 val F1=0.6173 epochs=12
+2026-12-05 16:09:02,497 e4_imbalance INFO fold 5: train AUPRC=0.9085 val AUPRC=0.7478 val F1=0.6691 epochs=15
+2026-12-05 16:10:16,927 e4_imbalance INFO smote: CV AUPRC 0.7761 F1 0.6615 | test F1 0.7132
+2026-12-05 16:10:16,928 e4_imbalance INFO === borderline_smote ===
+2026-12-05 16:11:09,923 e4_imbalance INFO fold 1: train AUPRC=0.8767 val AUPRC=0.8087 val F1=0.7016 epochs=14
+2026-12-05 16:11:46,115 e4_imbalance INFO fold 2: train AUPRC=0.8260 val AUPRC=0.7281 val F1=0.6607 epochs=10
+2026-12-05 16:12:32,702 e4_imbalance INFO fold 3: train AUPRC=0.8476 val AUPRC=0.8303 val F1=0.6903 epochs=12
+2026-12-05 16:13:18,481 e4_imbalance INFO fold 4: train AUPRC=0.8785 val AUPRC=0.7498 val F1=0.5866 epochs=12
+2026-12-05 16:14:32,722 e4_imbalance INFO fold 5: train AUPRC=0.9415 val AUPRC=0.7535 val F1=0.6184 epochs=20
+2026-12-05 16:15:42,065 e4_imbalance INFO borderline_smote: CV AUPRC 0.7741 F1 0.6515 | test F1 0.7047
+2026-12-05 16:15:42,066 e4_imbalance INFO === adasyn ===
+2026-12-05 16:16:53,986 e4_imbalance INFO fold 1: train AUPRC=0.9271 val AUPRC=0.8169 val F1=0.7231 epochs=17
+2026-12-05 16:17:40,000 e4_imbalance INFO fold 2: train AUPRC=0.8629 val AUPRC=0.7368 val F1=0.5501 epochs=12
+2026-12-05 16:18:43,329 e4_imbalance INFO fold 3: train AUPRC=0.9161 val AUPRC=0.8380 val F1=0.7500 epochs=17
+2026-12-05 16:19:18,294 e4_imbalance INFO fold 4: train AUPRC=0.8128 val AUPRC=0.7015 val F1=0.3007 epochs=9
+2026-12-05 16:20:00,113 e4_imbalance INFO fold 5: train AUPRC=0.8373 val AUPRC=0.7145 val F1=0.6696 epochs=11
+2026-12-05 16:20:48,099 e4_imbalance INFO adasyn: CV AUPRC 0.7616 F1 0.5987 | test F1 0.5604

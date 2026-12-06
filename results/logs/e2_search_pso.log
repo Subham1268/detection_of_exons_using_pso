@@ -1,0 +1,3 @@
+2026-10-22 20:42:49,427 data.extractor INFO Loaded 291 genes from /Users/subham/SUMATHI PROJECTS/detection_of_exons_using_pso/data/genbank; skipped 2: [('M18006', "organism is 'Planomicrobium okeanokoites'"), ('Z46254', "organism is 'Unknown.'")]
+2026-10-22 20:42:52,386 data.splits INFO 291 genes -> 291 similarity groups (0 similar pairs)
+2026-10-22 20:42:52,659 e2_search_pso INFO Search on 28519 inner-train / 7120 inner-val windows; 5904 test windows untouched

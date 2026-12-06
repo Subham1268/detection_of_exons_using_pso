@@ -1,0 +1,17 @@
+2026-12-05 15:49:02.446070: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-05 15:49:02.487285: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-05 15:49:02.487643: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-12-05 15:49:05,595 e3_final_default INFO Architecture (default): {'n_conv_layers': 2, 'filters': [32, 64], 'kernel_sizes': [3, 5], 'pool_sizes': [2, 2], 'dense_units': [128], 'dropout_rate': 0.3, 'learning_rate': 0.001}
+2026-12-05 15:49:05,844 data.extractor INFO Loaded 291 genes from /repo/data/genbank; skipped 2: [('M18006', "organism is 'Planomicrobium okeanokoites'"), ('Z46254', "organism is 'Unknown.'")]
+2026-12-05 15:49:12,616 data.splits INFO 291 genes -> 291 similarity groups (0 similar pairs)
+2026-12-05 15:49:45,121 e3_final_default INFO fold 1: train AUPRC=0.7898 val AUPRC=0.7248 val F1=0.6583 epochs=10
+2026-12-05 15:50:11,937 e3_final_default INFO fold 2: train AUPRC=0.8225 val AUPRC=0.6475 val F1=0.3145 epochs=10
+2026-12-05 15:50:39,017 e3_final_default INFO fold 3: train AUPRC=0.8052 val AUPRC=0.7405 val F1=0.5978 epochs=10
+2026-12-05 15:51:05,618 e3_final_default INFO fold 4: train AUPRC=0.8426 val AUPRC=0.6338 val F1=0.5771 epochs=10
+2026-12-05 15:51:34,367 e3_final_default INFO fold 5: train AUPRC=0.8505 val AUPRC=0.6406 val F1=0.5658 epochs=11
+2026-12-05 15:52:13,632 e3_final_default INFO seed 1: test AUPRC=0.7292 F1@0.5=0.2954 F1@0.06=0.6599
+2026-12-05 15:52:38,965 e3_final_default INFO seed 2: test AUPRC=0.7367 F1@0.5=0.6415 F1@0.29=0.6524
+2026-12-05 15:53:07,795 e3_final_default INFO seed 3: test AUPRC=0.7246 F1@0.5=0.6565 F1@0.48=0.6595
+2026-12-05 15:53:30,598 e3_final_default INFO seed 4: test AUPRC=0.7253 F1@0.5=0.3617 F1@0.22=0.6517
+2026-12-05 15:53:58,485 e3_final_default INFO seed 5: test AUPRC=0.7124 F1@0.5=0.6300 F1@0.44=0.6406
+2026-12-05 15:53:58,515 e3_final_default INFO TEST (default): AUC 0.9047±0.0034 AUPRC 0.7257 F1 0.5170±0.1739

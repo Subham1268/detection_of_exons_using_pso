@@ -1,0 +1,8 @@
+2026-12-05 15:50:04,852 data.extractor INFO Loaded 292 genes from /repo/data/genbank; skipped 1: [('M18006', 'no exon/CDS annotation')]
+2026-12-05 15:50:05,254 e1_leakage_A INFO Original pipeline: 42167 windows, 8345 positive
+2026-12-05 15:58:23,223 e1_leakage_A INFO A fold 1: val AUC=0.9487 F1=0.8894
+2026-12-05 16:06:30,063 e1_leakage_A INFO A fold 2: val AUC=0.9545 F1=0.8919
+2026-12-05 16:14:36,493 e1_leakage_A INFO A fold 3: val AUC=0.9527 F1=0.8984
+2026-12-05 16:22:58,836 e1_leakage_A INFO A fold 4: val AUC=0.9514 F1=0.8941
+2026-12-05 16:31:31,518 e1_leakage_A INFO A fold 5: val AUC=0.9484 F1=0.8870
+2026-12-05 16:40:17,445 e1_leakage_A INFO A test: AUC=0.8012 F1=0.5324

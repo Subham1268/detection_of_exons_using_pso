@@ -1,0 +1,4 @@
+2026-12-05 15:49:07,137 data.extractor INFO Loaded 291 genes from /repo/data/genbank; skipped 2: [('M18006', "organism is 'Planomicrobium okeanokoites'"), ('Z46254', "organism is 'Unknown.'")]
+2026-12-05 15:49:14,217 data.splits INFO 291 genes -> 291 similarity groups (0 similar pairs)
+2026-12-05 15:50:02,889 e5_baselines INFO kmer1-6_logistic_regression: CV AUPRC 0.5561 test AUPRC 0.5851 F1 0.5637
+2026-12-05 15:50:37,224 e5_baselines INFO kmer1-4_gradient_boosting: CV AUPRC 0.7167 test AUPRC 0.7383 F1 0.6604
